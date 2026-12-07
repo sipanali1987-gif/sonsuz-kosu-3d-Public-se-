@@ -1,11 +1,7 @@
 {
   "name": "Sonsuz Koşu 3D",
   "short_name": "Sonsuz Koşu",
-  "description": "Gerçekçi 3D sonsuz koşu oyunu",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "./",
   "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#ffffff",
-  "theme_color": "#ffffff"
+  "description": "3D sonsuz koşu oyunu"
 }
